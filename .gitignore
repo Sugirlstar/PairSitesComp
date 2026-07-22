@@ -1,0 +1,6 @@
+*.tmp
+*.err
+*.out
+*.log
+/tmp/
+
