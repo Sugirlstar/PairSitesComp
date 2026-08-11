@@ -5,6 +5,9 @@
 *.log
 /tmp/
 
+# Downloaded web page used to collect AmeriFlux links
+/DataPrepare_FLUXNET/Download_AmeriFlux_Data_Fluxnet.html
+
 # Generated analysis results
 /PreliminaryCheck/results/
 /Statistics/results/
