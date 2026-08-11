@@ -1,6 +1,18 @@
+# Job logs and temporary files
 *.tmp
 *.err
 *.out
 *.log
 /tmp/
 
+# Generated analysis results
+/PreliminaryCheck/results/
+/Statistics/results/
+/Composite/results/
+/Result_comparison_figures/results/
+
+# Generated or externally stored scientific data
+*.nc
+*.nc4
+*.parquet
+*.zarr/
